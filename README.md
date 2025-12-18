@@ -98,5 +98,5 @@ Banknote-Authentication/
 
 ## 🧑‍💻 Author
 
-**[Sandeep kumar](https://www.linkedin.com/in/sandeepkumar-ds) – Data Scientist & AI Engineer**
+**[Sandeep kumar](https://www.linkedin.com/in/sandeep-kumar-ds) – Data Scientist & AI Engineer**
 
